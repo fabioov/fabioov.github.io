@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<title>Venha ler com a gente | VoxPages</title>
+<meta property="og:site_name" content="VoxPages">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Venha ler com a gente">
+<meta property="og:description" content="Convite para um clube de leitura no VoxPages. Cada um no seu ritmo, sem spoiler.">
+<meta property="og:image" content="https://fabioov.github.io/clube/convite.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="convite.css">
+</head>
+<body>
+<main>
+  <p class="marca">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4.5h7.2c1 0 1.8.5 2.3 1.2V20c-.6-.6-1.4-.9-2.3-.9H2zM22 4.5h-7.2c-1 0-1.8.5-2.3 1.2V20c.6-.6 1.4-.9 2.3-.9H22z"/></svg>
+    VoxPages
+  </p>
+  <svg class="regua" viewBox="0 0 300 112" aria-hidden="true">
+    <g class="tracos" id="tracos">
+      <path class="lido" d="M10 72v32M23 72v18M36 72v18M49 72v18M62 72v18M75 72v32M88 72v18M101 72v18M114 72v18M127 72v18M140 72v32M153 72v18M166 72v18M179 72v18"/>
+      <path class="resto" d="M192 72v18M205 72v32M218 72v18M231 72v18M244 72v18M257 72v18M270 72v32M283 72v18"/>
+    </g>
+    <g class="p verde"><path d="M49 52v14"/><circle cx="49" cy="26" r="24"/><circle class="b" cx="49" cy="19" r="8"/><path class="c" d="M36 43a13 13 0 0 1 26 0z"/></g>
+    <g class="p coral"><path d="M127 52v14"/><circle cx="127" cy="26" r="24"/><circle class="b" cx="127" cy="19" r="8"/><path class="c" d="M114 43a13 13 0 0 1 26 0z"/></g>
+    <g class="p azul"><path d="M179 52v14"/><circle cx="179" cy="26" r="24"/><circle class="b" cx="179" cy="19" r="8"/><path class="c" d="M166 43a13 13 0 0 1 26 0z"/></g>
+    <g class="p cinza"><path d="M257 52v14"/><circle cx="257" cy="26" r="24"/><circle class="b" cx="257" cy="19" r="8"/><path class="c" d="M244 43a13 13 0 0 1 26 0z"/></g>
+  </svg>
+  <h1 data-t="titulo">Venha ler com a gente</h1>
+  <p class="resumo" data-t="resumo"></p>
+
+  <section class="cartao com-codigo">
+    <p class="rotulo" data-t="rotulo">Código do convite</p>
+    <p class="codigo" id="codigo"></p>
+    <button id="copiar" type="button" data-t="copiar" aria-live="polite"></button>
+  </section>
+  <p class="aviso sem-codigo" data-t="semCodigo"></p>
+
+  <p class="aviso so-android" data-t="android"></p>
+  <p class="aviso so-outro" data-t="computador"></p>
+  <a class="baixar" href="https://apps.apple.com/app/id6850376239" data-t="baixar">App Store</a>
+
+  <ol class="com-codigo">
+    <li data-t="passo1"></li>
+    <li data-t="passo2"></li>
+    <li data-t="passo3"></li>
+  </ol>
+  <p class="prazo com-codigo" data-t="prazo"></p>
+</main>
+<footer>
+  <a id="privacidade" href="/voxpages-legal/" data-t="privacidade">Privacidade</a>
+  <a id="termos" href="/voxpages-legal/" data-t="termos">Termos de uso</a>
+</footer>
+<script src="convite.js"></script>
+</body>
+</html>
