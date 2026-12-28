@@ -2,7 +2,7 @@
   "applinks": {
     "details": [
       {
-        "appIDs": ["7D576W2MC4.com.fssolutions.voxpages"],
+        "appIDs": ["7D576W2MC4.com.fssolutions.voxpages", "7D576W2MC4.com.fssolutions.voxpages.dev"],
         "components": [{ "/": "/clube/*", "comment": "Convite para um clube de leitura" }]
       }
     ]
